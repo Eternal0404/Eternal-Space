@@ -1,0 +1,28 @@
+{
+  "identifier": "default",
+  "description": "Default capabilities for VibeTerminal",
+  "local": true,
+  "windows": ["main"],
+  "permissions": [
+    "shell:allow-execute",
+    "shell:allow-open",
+    "shell:allow-kill",
+    "shell:allow-spawn",
+    "shell:allow-stdin-write",
+    "fs:allow-read-file",
+    "fs:allow-write-file",
+    "fs:allow-read-dir",
+    "fs:allow-create",
+    "fs:allow-exists",
+    "fs:allow-remove",
+    "fs:allow-copy-file",
+    "fs:allow-rename",
+    "fs:allow-app-read",
+    "fs:allow-app-write",
+    "dialog:allow-open",
+    "dialog:allow-save",
+    "dialog:allow-message",
+    "notification:default",
+    "stronghold:default"
+  ]
+}
